@@ -5,7 +5,7 @@ Aplicação web que resolve problemas de decisão multicritério com o método *
 - **Aplicação em produção:** https://multimoora-web.vercel.app
 - **Artigo base:** Brauers, W. K. M.; Zavadskas, E. K. (2010). [Project management by MULTIMOORA as an instrument for transition economies](https://journals.vilniustech.lt/index.php/TEDE/article/view/5832). *Technological and Economic Development of Economy*, 16(1), 5–24. doi:[10.3846/tede.2010.01](https://doi.org/10.3846/tede.2010.01)
 - **Slides do seminário:** [docs/slides-seminario.pdf](docs/slides-seminario.pdf) ([Google Slides](https://docs.google.com/presentation/d/1-i53nj2nmSsPQL0wVQx4wJhtBaI591flf8xyqsBQOR8/edit?usp=sharing))
-- **Slides da apresentação final:** [docs/apresentacao-final.pdf](docs/apresentacao-final.pdf) ([PPTX](docs/apresentacao-final.pptx))
+- **Slides da apresentação final:** [docs/apresentacao-final.pdf](docs/apresentacao-final.pdf)
 
 ## Autores
 
