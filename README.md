@@ -2,8 +2,24 @@
 
 Aplicação web que resolve problemas de decisão multicritério com o método **MULTIMOORA** (Sistema de Razões + Ponto de Referência + Forma Multiplicativa Completa, agregados pela teoria da dominância).
 
-- **Artigo base:** Brauers, W. K. M.; Zavadskas, E. K. (2010). [Project management by MULTIMOORA as an instrument for transition economies](https://journals.vilniustech.lt/index.php/TEDE/article/view/5832). *Technological and Economic Development of Economy*, 16(1), 5–24. doi:10.3846/tede.2010.01
-- **Aplicação em produção:** _(preencher com o link do deploy)_
+- **Aplicação em produção:** https://multimoora-web.vercel.app
+- **Artigo base:** Brauers, W. K. M.; Zavadskas, E. K. (2010). [Project management by MULTIMOORA as an instrument for transition economies](https://journals.vilniustech.lt/index.php/TEDE/article/view/5832). *Technological and Economic Development of Economy*, 16(1), 5–24. doi:[10.3846/tede.2010.01](https://doi.org/10.3846/tede.2010.01)
+- **Slides do seminário:** [docs/slides-seminario.pdf](docs/slides-seminario.pdf) ([Google Slides](https://docs.google.com/presentation/d/1-i53nj2nmSsPQL0wVQx4wJhtBaI591flf8xyqsBQOR8/edit?usp=sharing))
+- **Slides da apresentação final:** [docs/apresentacao-final.pdf](docs/apresentacao-final.pdf) ([PPTX](docs/apresentacao-final.pptx))
+
+## Autores
+
+Diego Lyra, Hugo Nicéas e João Pedro Bezerra — disciplina **Sistemas de Apoio à Decisão**, Centro de Informática (CIn), UFPE, 2026.2.
+
+![Tela da aplicação com o exemplo dos notebooks: entrada, ranking final, as três partes e a matriz ponderada](docs/images/app.png)
+
+## O método em resumo
+
+1. **Normalização vetorial:** x\*ᵢⱼ = xᵢⱼ / √(Σᵢ xᵢⱼ²); os pesos wⱼ são normalizados para somar 1.
+2. **Sistema de Razões:** yᵢ = Σ benefícios wⱼx\*ᵢⱼ − Σ custos wⱼx\*ᵢⱼ (maior é melhor).
+3. **Ponto de Referência:** rⱼ = melhor valor ponderado de cada critério; zᵢ = maxⱼ |rⱼ − wⱼx\*ᵢⱼ| (menor é melhor).
+4. **Forma Multiplicativa Completa:** Uᵢ = Π benefícios xᵢⱼ^wⱼ / Π custos xᵢⱼ^wⱼ (maior é melhor).
+5. **Teoria da dominância:** junta os três rankings no ranking final.
 
 ## Stack
 
